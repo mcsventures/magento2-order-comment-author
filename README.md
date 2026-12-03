@@ -23,22 +23,28 @@ Magento 2.4.8 and later do store the admin user ID on invoice, credit memo and s
 - Every hook is wrapped so that an error is written to `var/log/order_comment_author.log` and never stops an order from saving.
 
 <!-- mcm-screenshots:start -->
+## Video guide
+
+[![Order Comment Author for Magento 2 video guide](docs/guide-poster.jpg)](docs/guide.mp4)
+
+Click the image to watch the video guide (MP4).
+
 ## Screenshots
 
-![Order Comment Author for Magento 2: Order notes author](docs/order-notes-author.png)
-*Order notes author*
+![Order Comment Author for Magento 2: The author on every order note](docs/order-notes-author.png)
+*The author on every order note* Each new note under Notes for this Order shows which admin wrote it. Notes added before the module was installed stay as they were, without a name.
 
-![Order Comment Author for Magento 2: Comments history tab](docs/comments-history-tab.png)
-*Comments history tab*
+![Order Comment Author for Magento 2: Names in the Comments History tab](docs/comments-history-tab.png)
+*Names in the Comments History tab* The Comments History tab shows the same names next to status changes and invoice comments, so you can follow who did what on one order.
 
-![Order Comment Author for Magento 2: Hold unhold notes](docs/hold-unhold-notes.png)
-*Hold unhold notes*
+![Order Comment Author for Magento 2: Hold and unhold get their own notes](docs/hold-unhold-notes.png)
+*Hold and unhold get their own notes* Magento adds no history row when an order is put on hold or released. With action notes switched on, each hold and unhold gets a short private note with the admin's name.
 
-![Order Comment Author for Magento 2: Credit memo comment author](docs/credit-memo-comment-author.png)
-*Credit memo comment author*
+![Order Comment Author for Magento 2: Credit memo comments show the author too](docs/credit-memo-comment-author.png)
+*Credit memo comments show the author too* Comments on invoices, credit memos and shipments also show who wrote them, for example who added the Damaged item note to this refund.
 
-![Order Comment Author for Magento 2: Settings](docs/settings.png)
-*Settings*
+![Order Comment Author for Magento 2: Three switches, two on by default](docs/settings.png)
+*Three switches, two on by default* Recording and showing the author are on after install. Notes for cancel, hold and unhold are off by default because they add rows to order history.
 
 ![Order Comment Author for Magento 2, step by step](docs/flow.gif)
 
