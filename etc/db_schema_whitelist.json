@@ -1,0 +1,11 @@
+{
+    "sales_order_status_history": {
+        "column": {
+            "admin_user_id": true,
+            "admin_username": true
+        },
+        "index": {
+            "SALES_ORDER_STATUS_HISTORY_ADMIN_USER_ID": true
+        }
+    }
+}

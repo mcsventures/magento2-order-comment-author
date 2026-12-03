@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Store:etc/config.xsd">
+    <default>
+        <mconnect_order_comment_author>
+            <record>
+                <enabled>1</enabled>
+            </record>
+            <display>
+                <enabled>1</enabled>
+            </display>
+            <action_notes>
+                <enabled>0</enabled>
+            </action_notes>
+        </mconnect_order_comment_author>
+    </default>
+</config>

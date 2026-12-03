@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:Event/etc/events.xsd">
+    <event name="sales_order_status_history_save_before">
+        <observer name="mconnect_order_comment_author_stamp" instance="Mconnect\OrderCommentAuthor\Observer\StampAuthor"/>
+    </event>
+    <event name="order_cancel_after">
+        <observer name="mconnect_order_comment_author_cancel_note" instance="Mconnect\OrderCommentAuthor\Observer\CancelNote"/>
+    </event>
+    <event name="sales_order_save_before">
+        <observer name="mconnect_order_comment_author_hold_note" instance="Mconnect\OrderCommentAuthor\Observer\HoldNote"/>
+    </event>
+</config>

@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
+    <type name="Magento\Sales\Block\Adminhtml\Order\View\History">
+        <plugin name="mconnect_order_comment_author" type="Mconnect\OrderCommentAuthor\Plugin\OrderHistoryBlock"/>
+    </type>
+    <type name="Magento\Sales\Block\Adminhtml\Order\View\Tab\History">
+        <plugin name="mconnect_order_comment_author" type="Mconnect\OrderCommentAuthor\Plugin\CommentsHistoryTab"/>
+    </type>
+    <type name="Magento\Sales\Block\Adminhtml\Order\Comments\View">
+        <plugin name="mconnect_order_comment_author" type="Mconnect\OrderCommentAuthor\Plugin\EntityCommentsBlock"/>
+    </type>
+    <type name="Mconnect\OrderCommentAuthor\Model\AuthorNames">
+        <arguments>
+            <argument name="authSession" xsi:type="object">Magento\Backend\Model\Auth\Session\Proxy</argument>
+        </arguments>
+    </type>
+</config>

@@ -1,0 +1,38 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Config:etc/system_file.xsd">
+    <system>
+        <tab id="mconnect" translate="label" sortOrder="900">
+            <label>M-Connect Media</label>
+        </tab>
+        <section id="mconnect_order_comment_author" translate="label" type="text" sortOrder="240" showInDefault="1" showInWebsite="0" showInStore="0">
+            <class>separator-top</class>
+            <label>Order Comment Author</label>
+            <tab>mconnect</tab>
+            <resource>Mconnect_OrderCommentAuthor::config</resource>
+            <group id="record" translate="label" type="text" sortOrder="10" showInDefault="1" showInWebsite="0" showInStore="0">
+                <label>Record Comment Author</label>
+                <field id="enabled" translate="label comment" type="select" sortOrder="10" showInDefault="1" showInWebsite="0" showInStore="0">
+                    <label>Enabled</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                    <comment>Stores the signed-in admin user on every order history row created in the admin (comments, status changes, invoice and refund notes). Rows from the storefront, REST, GraphQL, cron and CLI are not touched.</comment>
+                </field>
+            </group>
+            <group id="display" translate="label" type="text" sortOrder="20" showInDefault="1" showInWebsite="0" showInStore="0">
+                <label>Show Comment Author</label>
+                <field id="enabled" translate="label comment" type="select" sortOrder="10" showInDefault="1" showInWebsite="0" showInStore="0">
+                    <label>Enabled</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                    <comment>Shows the admin name in Notes for this Order, the Comments History tab and on invoice, credit memo and shipment comments. Admin only, never on the storefront or in emails.</comment>
+                </field>
+            </group>
+            <group id="action_notes" translate="label" type="text" sortOrder="30" showInDefault="1" showInWebsite="0" showInStore="0">
+                <label>Notes for Cancel, Hold and Unhold</label>
+                <field id="enabled" translate="label comment" type="select" sortOrder="10" showInDefault="1" showInWebsite="0" showInStore="0">
+                    <label>Enabled</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                    <comment>Magento adds no history row when an admin cancels, holds or unholds an order. With Yes, the module adds a short note (not visible on the storefront, no email) so the action gets a row and an author. Off by default because it adds rows to order history.</comment>
+                </field>
+            </group>
+        </section>
+    </system>
+</config>
