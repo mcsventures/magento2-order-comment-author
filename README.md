@@ -9,7 +9,7 @@ Free Magento 2 module from M-Connect Media. It shows which admin user wrote each
 
 Open any order in the Magento admin and scroll to Notes for this Order. Every row has a date, a time, a status and the comment. None of them say who wrote it. On a store with three or more people in the admin, nobody can tell who promised the customer a refund, who changed the status to Complete, or who cancelled the order.
 
-It gets worse for Cancel, Hold and Unhold. Magento writes no history row at all for these buttons, so the order only shows its new status. The table behind order history, `sales_order_status_history`, has no column for the admin user.
+It gets worse for Cancel, Hold and Unhold. Magento usually writes no history row for these buttons, so the order only shows its new status. The exception is canceling an order with a payment authorization that Magento voids online. The table behind order history, `sales_order_status_history`, has no column for the admin user.
 
 Magento 2.4.8 and later do store the admin user ID on invoice, credit memo and shipment comments, but only to decide who may edit a comment. The admin never shows it.
 
@@ -19,7 +19,7 @@ Magento 2.4.8 and later do store the admin user ID on invoice, credit memo and s
 - Fills them for every history row created while an admin is signed in: comments from the order view, status changes, and the notes Magento writes when an admin creates an invoice or a credit memo ("Captured amount of...", "We refunded...").
 - Shows **by Jane Smith (jsmith)** on each row in Notes for this Order and in the Comments History tab. If the admin user was deleted later, the stored username still shows.
 - Shows the admin name on invoice, credit memo and shipment comments, on their own view pages and in the Comments History tab, using the `user_id` column Magento already fills on 2.4.8 and later.
-- **Notes for cancel, hold and unhold** (off by default). When switched on, the module adds "Order canceled.", "Order put on hold." or "Hold released." to the order history with the admin's name. This also works for the Cancel, Hold and Unhold mass actions in the order grid. The note is not visible on the storefront and sends no email.
+- **Notes for cancel, hold and unhold** (off by default). When switched on, the module adds "Order canceled.", "Order put on hold." or "Hold released." to the order history with the admin's name. When Magento writes its own row for a cancel ("Canceled order online"), the module puts the admin's name on that row and adds no second one. This also works for the Cancel, Hold and Unhold mass actions in the order grid. The note is not visible on the storefront and sends no email.
 - Every hook is wrapped so that an error is written to `var/log/order_comment_author.log` and never stops an order from saving.
 
 <!-- mcm-screenshots:start -->
