@@ -157,6 +157,8 @@ Need the admin name in an order export, a report or a Slack message? Our [Magent
 - Admin Session Manager: [GitHub](https://github.com/mcsventures/magento2-admin-session-manager), [product page](https://www.mconnectmedia.com/magento-2-admin-session-manager.html)
 - Order Fraud Hold: [GitHub](https://github.com/mcsventures/magento2-order-fraud-hold), [product page](https://www.mconnectmedia.com/magento-2-order-fraud-hold.html)
 
+- Group Minimum Order: [GitHub](https://github.com/mcsventures/magento2-group-minimum-order) | [Product page](https://www.mconnectmedia.com/magento-2-group-minimum-order.html)
+
 All our Magento 2 extensions: [https://www.mconnectmedia.com/magento-2-extensions.html](https://www.mconnectmedia.com/magento-2-extensions.html)
 
 ## License
